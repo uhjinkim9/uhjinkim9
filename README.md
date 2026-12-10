@@ -23,6 +23,7 @@
 
 ### 주요 저장소
 - [**aws-terraform**](https://github.com/uhjinkim9/aws-terraform) — AWS 인프라 IaC(Terraform) 및 독립 모니터링 스택
+- **helm-chart** *(Private)* — Argo CD App-of-Apps 기반 k3s 서비스 Helm 차트 및 GitOps 배포 매니페스트
 - [**household-budget**](https://github.com/uhjinkim9/household-budget) — 공유 가계부 웹·PWA 서비스 **씀씀이표** ([바로가기](https://household-budget.mercury-lab.uk/))
 - [**poo-diary**](https://github.com/uhjinkim9/poo-diary) — 배변·식단·운동·주기 컨디션 로그 PWA **Poo Diary** ([바로가기](https://poo-diary.mercury-lab.uk/))
 - [**portfolio**](https://github.com/uhjinkim9/portfolio) — 인프라 아키텍처와 운영 기록을 담은 포트폴리오 웹
