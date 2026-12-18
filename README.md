@@ -18,9 +18,11 @@
 | **NHN → AWS k3s** | 완료 | Public Bastion(HAProxy) → Private k3s(Traefik), HTTP 308 / HTTPS 200 검증 |
 | **GitOps 배포** | 완료 | GitHub Actions → GHCR → Helm Chart → Argo CD App-of-Apps (`Synced / Healthy`) |
 | **PostgreSQL 백업·알림** | 완료 | DB 4개 통합(18.6) · `pg_dump` + `age` 암호화 + Cloudflare R2 보관 · `systemd` 실패 시 Discord 알림 |
-| **Terraform IaC** | 진행 중 | Bootstrap(S3 Backend · Native Lockfile · R2 백업) 및 Production VPC 최초 편입 · 나머지 리소스 순차 편입 중 |
+| **Terraform IaC** | 완료 | Bootstrap(S3 Backend · Native Lockfile · R2 백업) + Production VPC·네트워크·보안 그룹·EC2 3대 등 운영 리소스 34개 편입 완료 · Import-only Gate 검증 및 전체 Plan No Changes 확인 |
 | **독립 모니터링** | 완료 | 별도 ARM64 EC2(`t4g.small`) Prometheus · Grafana · Alertmanager · Blackbox · HTTPS 5개 프로브(`8/8 UP`) · Grafana 중단 중에도 Discord 알림 유지 검증 |
-| **향후 과제** | 예정 | Loki/Alloy 중앙 로그 수집 · 나머지 Production 리소스 편입 및 전체 DR 검증 |
+| **성능·AIOps 검증** | 완료 | 3개 서비스(`/api/metrics`) Prometheus 14일 수집 · Grafana `Service Traffic Analysis` · `API Load Test (RED)` 대시보드 · `promtool` 검증 알람(`APIHighErrorRate`, `APIHighLatency`, `ScrapeTargetDown`) · 원본 알림과 분리된 Gemini 무료 티어(`gemini-3.5-flash-lite`) `aiops-bot` 원인 분석·Fallback 구축 |
+| **부하 테스트 (k6)** | 완료 | 씀씀이표 API(0.5 vCPU/512Mi) 대상 `sleep(0.1)` 82.3 req/s · p95 88.1ms · 5xx 0%, `sleep(0)` 73,526건 · 98.03 req/s · 에러 0% · p95 1.27초 및 03:58 KST AIOps Bot 실전 원인 분석 동작 확인 |
+| **향후 과제** | 예정 | `/api/dashboard/balance` 병목 최적화 · 쓰기(`POST`) 부하 검증 · Loki/Alloy 중앙 로그 수집 |
 
 ### 주요 저장소
 - **aws-terraform** *(Private)* — AWS 인프라 IaC(Terraform) 및 독립 모니터링 스택
@@ -43,6 +45,7 @@
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=plastic&logo=prometheus&logoColor=white" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=plastic&logo=grafana&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=plastic&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=plastic&logo=k6&logoColor=white" />
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=plastic&logo=jenkins&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=cloudflare&logoColor=white" />
 </p>
