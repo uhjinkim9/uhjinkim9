@@ -3,6 +3,7 @@
 2년간 TypeScript 백엔드로 일했고, 지금은 개인 프로젝트 **Mercury Lab**이라는 이름으로 서비스를 직접 설계·배포·운영하며 **DevOps와 운영 자동화**로 영역을 넓히고 있습니다.
 
 - 🌐 **Portfolio**: [portfolio.mercury-lab.uk](https://portfolio.mercury-lab.uk/)
+- 📝 **Tech Blog**: [velog.io/@uhjinkim9](https://velog.io/@uhjinkim9/series)
 - 📝 **Personal Blog**: [blog.naver.com/rtqa](https://blog.naver.com/rtqa)
 - 📫 **Email**: uhjinkim9@gmail.com
 
